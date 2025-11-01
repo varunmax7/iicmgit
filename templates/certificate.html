@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+
+{% block title %}Rating Certificate - IIC MGIT{% endblock %}
+
+{% block content %}
+    <!-- Certificate Hero Section -->
+    <section class="gallery-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Rating Certificate 2023 – 2024</h2>
+                <p>Official recognition of our outstanding performance</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificate Display Section -->
+    <section id="certificate" class="section-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Achievement</h2>
+                <p>We are proud to announce that our IIC has achieved an outstanding rating for the academic year 2023-2024</p>
+            </div>
+            
+            <div class="certificate-container" style="text-align: center;">
+                <div class="certificate-image" style="max-width: 800px; margin: 0 auto 30px; border: 10px solid #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                    <img src="{{ url_for('static', filename='images/certificate.png') }}" 
+                         alt="IIC Rating Certificate 2023-2024" 
+                         style="width: 100%; height: auto; display: block;"
+                         onerror="this.src='https://via.placeholder.com/800x600/0051ff/ffffff?text=Certificate+Not+Found'">
+                </div>
+                
+                <div class="certificate-actions" style="margin-top: 30px;">
+                    <a href="{{ url_for('download_certificate') }}" class="btn" style="margin-right: 15px;">
+                        <i class="fas fa-download"></i> Download Certificate
+                    </a>
+                    <button onclick="window.print()" class="btn" style="background: var(--gray);">
+                        <i class="fas fa-print"></i> Print Certificate
+                    </button>
+                </div>
+                
+                <div class="certificate-info" style="max-width: 600px; margin: 40px auto 0; text-align: left; background: white; padding: 30px; border-radius: 12px; box-shadow: var(--shadow);">
+                    <h3 style="color: var(--secondary); margin-bottom: 20px;">Certificate Details</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 15px; padding-left: 25px; position: relative;">
+                            <i class="fas fa-award" style="color: var(--accent); position: absolute; left: 0; top: 5px;"></i>
+                            <strong>Academic Year:</strong> 2023-2024
+                        </li>
+                        <li style="margin-bottom: 15px; padding-left: 25px; position: relative;">
+                            <i class="fas fa-star" style="color: var(--accent); position: absolute; left: 0; top: 5px;"></i>
+                            <strong>Rating:</strong> Outstanding Performance
+                        </li>
+                        <li style="margin-bottom: 15px; padding-left: 25px; position: relative;">
+                            <i class="fas fa-calendar" style="color: var(--accent); position: absolute; left: 0; top: 5px;"></i>
+                            <strong>Issued:</strong> Ministry of Education's Innovation Cell
+                        </li>
+                        <li style="margin-bottom: 15px; padding-left: 25px; position: relative;">
+                            <i class="fas fa-university" style="color: var(--accent); position: absolute; left: 0; top: 5px;"></i>
+                            <strong>Institution:</strong> MGIT, Hyderabad
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}
