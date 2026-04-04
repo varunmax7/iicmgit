@@ -1017,6 +1017,10 @@ footer {
         height: 40px;
         width: 40px;
     }
+    
+    .spline-bg {
+        transform: scale(1.6) translateY(5%);
+    }
 }
 
 @media (max-width: 480px) {
@@ -1041,7 +1045,7 @@ footer {
     }
     
     .logo-section {
-        flex-direction: column;
+        flex-direction: row;
         gap: 8px;
     }
 }
