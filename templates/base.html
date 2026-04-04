@@ -11,18 +11,14 @@
         rel="stylesheet">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     <script>
-        // Check for saved user preference, if any, on load of the website
-        const savedTheme = localStorage.getItem('theme') ? localStorage.getItem('theme') : null;
-        if (savedTheme) {
-            document.documentElement.setAttribute('data-theme', savedTheme);
-            if (savedTheme === 'dark') {
-                document.documentElement.classList.add('dark-mode');
-            }
-        }
+        // Force Dark Mode initially, clearing old light mode states.
+        localStorage.setItem('theme', 'dark');
+        document.documentElement.setAttribute('data-theme', 'dark');
+        document.documentElement.classList.add('dark-mode');
     </script>
 </head>
 
-<body>
+<body class="dark-mode">
     <!-- Header -->
     <header id="main-header">
         <div class="container">
@@ -138,12 +134,12 @@
             // Also toggle body class for older CSS selectors
             const realBody = document.body;
             
-            const currentTheme = localStorage.getItem('theme') ? localStorage.getItem('theme') : null;
-            if (currentTheme) {
-                if (currentTheme === 'dark') {
-                    realBody.classList.add('dark-mode');
-                    themeToggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
-                }
+            const currentTheme = localStorage.getItem('theme') || 'dark';
+            if (currentTheme === 'dark') {
+                realBody.classList.add('dark-mode');
+                themeToggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
+            } else {
+                themeToggleBtn.innerHTML = '<i class="fas fa-moon"></i>';
             }
 
             themeToggleBtn.addEventListener('click', function (e) {
