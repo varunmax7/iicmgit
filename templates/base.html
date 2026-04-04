@@ -10,6 +10,16 @@
         href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script>
+        // Check for saved user preference, if any, on load of the website
+        const savedTheme = localStorage.getItem('theme') ? localStorage.getItem('theme') : null;
+        if (savedTheme) {
+            document.documentElement.setAttribute('data-theme', savedTheme);
+            if (savedTheme === 'dark') {
+                document.documentElement.classList.add('dark-mode');
+            }
+        }
+    </script>
 </head>
 
 <body>
@@ -52,6 +62,7 @@
                             <li><a href="{{ url_for('index') }}#gallery" class="nav-link">Gallery</a></li>
                             <li><a href="{{ url_for('index') }}#testimonials" class="nav-link">Testimonials</a></li>
                             <li><a href="{{ url_for('index') }}#contact" class="nav-link">Contact</a></li>
+                            <li><a href="#" id="theme-toggle-btn" class="nav-link"><i class="fas fa-moon"></i></a></li>
                         </ul>
                     </nav>
                 </div>
@@ -120,6 +131,36 @@
     </a>
 
     <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const themeToggleBtn = document.getElementById('theme-toggle-btn');
+            const body = document.documentElement;
+            // Also toggle body class for older CSS selectors
+            const realBody = document.body;
+            
+            const currentTheme = localStorage.getItem('theme') ? localStorage.getItem('theme') : null;
+            if (currentTheme) {
+                if (currentTheme === 'dark') {
+                    realBody.classList.add('dark-mode');
+                    themeToggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
+                }
+            }
+
+            themeToggleBtn.addEventListener('click', function (e) {
+                e.preventDefault();
+                realBody.classList.toggle('dark-mode');
+                body.classList.toggle('dark-mode');
+                let theme = 'light';
+                if (realBody.classList.contains('dark-mode')) {
+                    theme = 'dark';
+                    themeToggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
+                } else {
+                    themeToggleBtn.innerHTML = '<i class="fas fa-moon"></i>';
+                }
+                localStorage.setItem('theme', theme);
+            });
+        });
+    </script>
 </body>
 
 </html>

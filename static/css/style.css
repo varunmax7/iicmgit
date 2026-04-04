@@ -363,7 +363,8 @@ section {
 }
 
 .card ul {
-    list-style-position: inside;
+    list-style: none;
+    padding-left: 0;
     margin-left: 10px;
 }
 
@@ -1282,4 +1283,60 @@ footer {
     .gallery-image-wrapper {
         height: 220px;
     }
+}
+
+/* --- Dark Mode Styles --- */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+body.dark-mode .section-light {
+    background-color: #1a1a1a;
+}
+body.dark-mode .card,
+body.dark-mode table,
+body.dark-mode .contact-card,
+body.dark-mode .testimonial-slide {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    border-color: #333;
+}
+body.dark-mode tr:nth-child(even) {
+    background-color: #2a2a2a;
+}
+body.dark-mode tr:hover {
+    background-color: #333;
+}
+body.dark-mode th, body.dark-mode td {
+    border-bottom: 1px solid #444;
+}
+body.dark-mode .testimonial-text {
+    color: #ccc;
+}
+body.dark-mode .search-box, 
+body.dark-mode .filter-select {
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+    border-color: #444;
+}
+body.dark-mode .tab {
+    color: #aaa;
+}
+body.dark-mode .tab.active {
+    color: var(--accent);
+}
+body.dark-mode .tab.active::after {
+    background-color: var(--accent);
+}
+body.dark-mode .footer-section h3, 
+body.dark-mode .footer-section p,
+body.dark-mode .footer-section a {
+    color: #e0e0e0;
+}
+/* Ensure links in dark mode are visible */
+body.dark-mode a {
+    color: var(--accent);
+}
+body.dark-mode .btn {
+    color: #fff;
 }
