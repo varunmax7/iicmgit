@@ -1362,9 +1362,38 @@ body.dark-mode .footer-section a {
     color: #e0e0e0;
 }
 /* Ensure links in dark mode are visible */
-body.dark-mode a {
+body.dark-mode a:not(header a):not(.btn) {
     color: var(--accent);
 }
 body.dark-mode .btn {
     color: #fff;
+}
+
+/* Header Dark Mode fixes */
+body.dark-mode header {
+    background: #121212 !important;
+    border-bottom: 1px solid #333;
+}
+body.dark-mode .header-scrolled {
+    background: rgba(18, 18, 18, 0.95) !important;
+}
+body.dark-mode header a {
+    color: #e0e0e0;
+}
+body.dark-mode header a:hover, body.dark-mode header a.active {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Rating Certificate Dark Mode fixes */
+body.dark-mode .rating-certificate {
+    background: linear-gradient(135deg, #1f1f1f, #2a2a2a);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid #333;
+}
+body.dark-mode .rating-certificate h3 {
+    color: #fff;
+}
+body.dark-mode .rating-certificate p {
+    color: #ccc;
 }
