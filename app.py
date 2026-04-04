@@ -102,7 +102,26 @@ def init_sample_data():
             { "name": "M Sai Sri Bharani", "roll_no": "24261A1435", "branch": "Mechatronics", "year_sem": "2nd", "phone": "6281194936", "email": "msaisribharani_mct241435@mgit.ac.in", "role": "Member" },
             { "name": "P. Ramyaranjini", "roll_no": "22261A0229", "branch": "EEE", "year_sem": "4th", "phone": "7013205614", "email": "pramyaranjini_eee220229@mgit.ac.in", "role": "Served" },
             { "name": "Barathala Sai Chetan", "roll_no": "22261A0410", "branch": "ECE-1", "year_sem": "IV", "phone": "9392741859", "email": "bsaichetan_ece220410@mgit.ac.in", "role": "Previous Head - Served" },
-            { "name": "Battu Vighnesh", "roll_no": "22261A0411", "branch": "ECE-1", "year_sem": "IV", "phone": "9398952819", "email": "bvighnesh_ece220411@mgit.ac.in", "role": "Served" }
+            { "name": "Battu Vighnesh", "roll_no": "22261A0411", "branch": "ECE-1", "year_sem": "IV", "phone": "9398952819", "email": "bvighnesh_ece220411@mgit.ac.in", "role": "Served" },
+            { "name": "Vishwanath", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "kvishwanathcsd_256739@mgit.ac.in", "role": "Member" },
+            { "name": "I. Laasya Reddy", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "ilaasyareddy_csd256727@mgit.ac.in", "role": "Member" },
+            { "name": "Saijeshwanth", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "bsaijeshwanth_csd256715@gmail.com", "role": "Member" },
+            { "name": "Md Faisal Tabrez", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "Mfaisaltabrez_cse230535@mgit.ac.in", "role": "Member" },
+            { "name": "T. Shashank", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "tshashank_csb243261@mgit.ac.in", "role": "Member" },
+            { "name": "P.Sri Manya", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "psrimanya_cse2405a9@mgit.ac.in", "role": "Member" },
+            { "name": "Rishanth Patkar", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "prishanth_cse2505q2@mgit.ac.in", "role": "Member" },
+            { "name": "Hemesh Reddy", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "nhemeshreddy_csd256745@mgit.ac.in", "role": "Member" },
+            { "name": "Prisha Vishal Mistry", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "pvishalmistry_csd256750@mgit.ac.in", "role": "Member" },
+            { "name": "A.P.S.Karthik", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "apramodsaikarthik_civ240102@mgit.ac.in", "role": "Member" },
+            { "name": "Likhitha Yepalagunta", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "ylikhitha_cse240564@mgit.ac.in", "role": "Member" },
+            { "name": "Hasini Suppala", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "shasini_csd256760@mgit.ac.in", "role": "Member" },
+            { "name": "Purna Chandra Pranav Baggam", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "pranavbaggam8@gmail.com", "role": "Member" },
+            { "name": "T S Karthik", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "tsiddharthakarthik_cse240554@mgit.ac.in", "role": "Member" },
+            { "name": "Thulluri Karthikeya Narayana", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "tkarthikeyanarayana_csm246662@mgit.ac.in", "role": "Member" },
+            { "name": "Shreyash Nuguru", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "nshreyash_csb253237@mgit.ac.in", "role": "Member" },
+            { "name": "Sharan Mittapalli", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "smittapalli_csd256756@mgit.ac.in", "role": "Member" },
+            { "name": "Akshayapriya", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "aakshayapriya_cse230570@mgit.ac.in", "role": "Member" },
+            { "name": "Saketh Reddy Ginne", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "gsakethreddy_cse2505l9@mgit.ac.in", "role": "Member" }
         ]
         
         for member_data in sample_members:
@@ -124,24 +143,26 @@ def init_sample_data():
     # Add sample activities
     if Activity.query.count() == 0:
         sample_activities = [
-            # Past Events (2024)
+            # Past Events (2024-2025)
             { "name": "Motivational Session By Successful Entrepreneur / Start-Up Founder", "date": "30 September 2024", "venue": "MGIT, Hyderabad", "overview": "09:30 AM to 1:00 PM; Speaker: K. Surya Prakash, CEO - Deeloop Technologies; Motivational talk on entrepreneurship and startup experiences.", "event_type": "past" },
             { "name": "Ideathon Hack4SDE", "date": "19 October 2024", "venue": "MGIT C Block Seminar Hall and E Block 301, Hyderabad", "overview": "Hackathon event focused on ideation and problem-solving for sustainable development; full-day event with participants pitching ideas.", "event_type": "past" },
             { "name": "Motivational Session by Successful Innovator", "date": "22 October 2024", "venue": "MGIT, Hyderabad", "overview": "09:30 AM to 12:30 PM; Speaker: Ms. Shantha Nerametla; Inspirational session sharing success stories in innovation.", "event_type": "past" },
+            { "name": "Panel discussion with innovation and Start-up Ecosystem Enablers", "date": "21 November 2024", "venue": "MGIT Auditorium, Hyderabad", "overview": "Interactive panel with ecosystem enablers discussing opportunities, challenges, and support for startups at regional, state, and national levels.", "event_type": "past" },
+            { "name": "Lean Start-up & Minimum Viable Product/Business – Boot Camp", "date": "25 February 2025", "venue": "MGIT, Hyderabad", "overview": "09:15 AM to 04:15 PM; Speakers: Ayush Kulkarni (Founder, BrightPitch) and Nivas Salla (Founder, LearnApart); Hands-on boot camp and mentoring on lean startup principles and developing MVPs.", "event_type": "past" },
+            { "name": "Protecting Intellectual Property Rights (IPRs) and IP Management for Start-ups", "date": "24 April 2025", "venue": "MGIT, Hyderabad", "overview": "01:15 PM to 4:15 PM; Speaker: Dr. Umakanth Choudhury, Professor and Advisor at CBIT; Workshop on IPR protection strategies and IP management essentials for startups.", "event_type": "past" },
+            { "name": "Achieving Value Proposition Fit & Business Fit", "date": "30 July 2025", "venue": "MGIT Auditorium, Hyderabad", "overview": "Full session in Quarter IV; Speaker: Dr. K.C. Sabitha, Convener IIC MGIT; Focus on aligning value propositions with business models and market needs.", "event_type": "past" },
+            { "name": "Process of Establishing a Startup-NSIC(MSME)", "date": "31 July 2025", "venue": "MGIT, Hyderabad", "overview": "10:00 AM to 12:15 PM; Speaker: Mr. Abdul Khadar, Deputy Manager, NSIC(MSME); Guidance on the step-by-step process of registering and establishing startups under MSME schemes.", "event_type": "past" },
+            { "name": "Session on Business Model Canvas", "date": "4 August 2025", "venue": "MGIT, Hyderabad", "overview": "1:00 PM to 4:00 PM; Speaker: Sunil Reddy VemaReddy; Interactive session on using the Business Model Canvas tool for startup planning.", "event_type": "past" },
+            { "name": "Session on Achieving Problem-Solution Fit and Product-Market Fit", "date": "4 August 2025", "venue": "MGIT, Hyderabad", "overview": "10:00 AM to 12:30 PM; Speaker: Sunil Reddy VemaReddy; Strategies for validating problem-solution alignment and achieving product-market fit in early-stage ventures.", "event_type": "past" },
+            { "name": "Commercialization of Lab Technologies & Technology Transfer", "date": "26 August 2025", "venue": "MGIT, Hyderabad", "overview": "10:00 AM to 1:00 PM; Speaker: N. Venkata Reddy; Overview of innovation processes, technology readiness levels, and commercialization pathways for lab technologies.", "event_type": "past" },
+            { "name": "Problem Solving and Ideation Workshop", "date": "26 August 2025", "venue": "MGIT, Hyderabad", "overview": "1:15 PM to 4:15 PM; Speaker: N. Venkata Reddy; Practical workshop on ideation techniques and structured problem-solving for innovative solutions.", "event_type": "past" },
+            { "name": "Session on Angel Investment & Venture Capital Funding Opportunity", "date": "29 August 2025", "venue": "MGIT, Hyderabad", "overview": "10:00 AM to 12:30 PM; Speaker: Dr. Shiva Kumar M.P., Associate Professor at IIRM; Insights into funding opportunities via angel investors and VC for early-stage startups.", "event_type": "past" },
+            { "name": "B-Plan Pitch: Demo Day & Exhibition", "date": "30 August 2025", "venue": "MGIT, Hyderabad", "overview": "09:30 AM to 4:30 PM; Demo day event for pitching business plans, showcasing innovations, and networking with potential investors.", "event_type": "past" },
             
-            # Upcoming Events (2025)
-            { "name": "Panel discussion with innovation and Start-up Ecosystem Enablers", "date": "21 November 2024", "venue": "MGIT Auditorium, Hyderabad", "overview": "Interactive panel with ecosystem enablers discussing opportunities, challenges, and support for startups at regional, state, and national levels.", "event_type": "upcoming" },
-            { "name": "Lean Start-up & Minimum Viable Product/Business – Boot Camp", "date": "25 February 2025", "venue": "MGIT, Hyderabad", "overview": "09:15 AM to 04:15 PM; Speakers: Ayush Kulkarni (Founder, BrightPitch) and Nivas Salla (Founder, LearnApart); Hands-on boot camp and mentoring on lean startup principles and developing MVPs.", "event_type": "upcoming" },
-            { "name": "Protecting Intellectual Property Rights (IPRs) and IP Management for Start-ups", "date": "24 April 2025", "venue": "MGIT, Hyderabad", "overview": "01:15 PM to 4:15 PM; Speaker: Dr. Umakanth Choudhury, Professor and Advisor at CBIT; Workshop on IPR protection strategies and IP management essentials for startups.", "event_type": "upcoming" },
-            { "name": "Achieving Value Proposition Fit & Business Fit", "date": "30 July 2025", "venue": "MGIT Auditorium, Hyderabad", "overview": "Full session in Quarter IV; Speaker: Dr. K.C. Sabitha, Convener IIC MGIT; Focus on aligning value propositions with business models and market needs.", "event_type": "upcoming" },
-            { "name": "Process of Establishing a Startup-NSIC(MSME)", "date": "31 July 2025", "venue": "MGIT, Hyderabad", "overview": "10:00 AM to 12:15 PM; Speaker: Mr. Abdul Khadar, Deputy Manager, NSIC(MSME); Guidance on the step-by-step process of registering and establishing startups under MSME schemes.", "event_type": "upcoming" },
-            { "name": "Session on Business Model Canvas", "date": "4 August 2025", "venue": "MGIT, Hyderabad", "overview": "1:00 PM to 4:00 PM; Speaker: Sunil Reddy VemaReddy; Interactive session on using the Business Model Canvas tool for startup planning.", "event_type": "upcoming" },
-            { "name": "Session on Achieving Problem-Solution Fit and Product-Market Fit", "date": "4 August 2025", "venue": "MGIT, Hyderabad", "overview": "10:00 AM to 12:30 PM; Speaker: Sunil Reddy VemaReddy; Strategies for validating problem-solution alignment and achieving product-market fit in early-stage ventures.", "event_type": "upcoming" },
-            { "name": "Commercialization of Lab Technologies & Technology Transfer", "date": "26 August 2025", "venue": "MGIT, Hyderabad", "overview": "10:00 AM to 1:00 PM; Speaker: N. Venkata Reddy; Overview of innovation processes, technology readiness levels, and commercialization pathways for lab technologies.", "event_type": "upcoming" },
-            { "name": "Problem Solving and Ideation Workshop", "date": "26 August 2025", "venue": "MGIT, Hyderabad", "overview": "1:15 PM to 4:15 PM; Speaker: N. Venkata Reddy; Practical workshop on ideation techniques and structured problem-solving for innovative solutions.", "event_type": "upcoming" },
-            { "name": "Session on Angel Investment & Venture Capital Funding Opportunity", "date": "29 August 2025", "venue": "MGIT, Hyderabad", "overview": "10:00 AM to 12:30 PM; Speaker: Dr. Shiva Kumar M.P., Associate Professor at IIRM; Insights into funding opportunities via angel investors and VC for early-stage startups.", "event_type": "upcoming" },
-            { "name": "B-Plan Pitch: Demo Day & Exhibition", "date": "30 August 2025", "venue": "MGIT, Hyderabad", "overview": "09:30 AM to 4:30 PM; Demo day event for pitching business plans, showcasing innovations, and networking with potential investors.", "event_type": "upcoming" }
+            # Upcoming Events
+            { "name": "BITS HYD E-Summit", "date": "02 - 05 April 2026", "venue": "BITS Hyderabad", "overview": "Features exciting events including Launchpad and the DP World Hackathon.", "event_type": "upcoming" }
         ]
+
         
         for activity_data in sample_activities:
             activity = Activity(
@@ -349,4 +370,4 @@ if __name__ == '__main__':
     with app.app_context():
         db.create_all()
         init_sample_data()
-    app.run(host='0.0.0.0', port=5000, debug=False)
+    app.run(host='0.0.0.0', port=8080, debug=False)

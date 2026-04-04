@@ -1,13 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}Institution's Innovation Council (IIC) - MGIT{% endblock %}</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
+
 <body>
     <!-- Header -->
     <header id="main-header">
@@ -17,7 +21,8 @@
                 <div class="logo-section">
                     <!-- Main IIC Logo -->
                     <div class="main-logo">
-                        <img src="{{ url_for('static', filename='images/iic.png') }}" alt="IIC Logo" onerror="this.src='https://via.placeholder.com/50x50/0051ff/ffffff?text=IIC'">
+                        <img src="{{ url_for('static', filename='images/iic.png') }}" alt="IIC Logo"
+                            onerror="this.src='https://via.placeholder.com/50x50/0051ff/ffffff?text=IIC'">
                     </div>
 
                     <!-- X Separator -->
@@ -25,7 +30,8 @@
 
                     <!-- Collaborative Logo -->
                     <div class="collaborative-logo">
-                        <img src="{{ url_for('static', filename='images/idea.png') }}" alt="Idea Incubator Logo" onerror="this.src='https://via.placeholder.com/45x45/008489/ffffff?text=IDEA'">
+                        <img src="{{ url_for('static', filename='images/idea.png') }}" alt="Idea Incubator Logo"
+                            onerror="this.src='https://via.placeholder.com/45x45/008489/ffffff?text=IDEA'">
                     </div>
                 </div>
 
@@ -55,16 +61,16 @@
 
     <!-- Flash Messages -->
     {% with messages = get_flashed_messages(with_categories=true) %}
-        {% if messages %}
-            <div class="flash-messages">
-                {% for category, message in messages %}
-                    <div class="flash-message {{ category }}">
-                        {{ message }}
-                        <button class="flash-close">&times;</button>
-                    </div>
-                {% endfor %}
-            </div>
-        {% endif %}
+    {% if messages %}
+    <div class="flash-messages">
+        {% for category, message in messages %}
+        <div class="flash-message {{ category }}">
+            {{ message }}
+            <button class="flash-close">&times;</button>
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
     {% endwith %}
 
     <!-- Main Content -->
@@ -78,12 +84,11 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <h3>About IIC</h3>
-                    <p>The Institution's Innovation Council (IIC) is a platform established to promote innovation and entrepreneurship among faculty and students.</p>
+                    <p>The Institution's Innovation Council (IIC) is a platform established to promote innovation and
+                        entrepreneurship among faculty and students.</p>
                     <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/idea.mgit/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/idea-incubator-mgit-r-d/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
                     </div>
                 </div>
                 <div class="footer-section">
@@ -104,7 +109,7 @@
                 </div>
             </div>
             <div class="copyright">
-                <p>&copy; 2023 Institution's Innovation Council. All Rights Reserved.</p>
+                <p>&copy; 2026 Institution's Innovation Council. All Rights Reserved.</p>
             </div>
         </div>
     </footer>
@@ -116,4 +121,5 @@
 
     <script src="{{ url_for('static', filename='js/script.js') }}"></script>
 </body>
+
 </html>

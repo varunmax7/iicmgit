@@ -148,10 +148,10 @@
                 <p>Explore our upcoming and past events, workshops, and initiatives</p>
             </div>
             <div class="tabs">
-                <div class="tab active" data-tab="upcoming">Past Events</div>
-                <div class="tab" data-tab="past">Upcoming Events</div>
+                <div class="tab" data-tab="upcoming">Upcoming Events</div>
+                <div class="tab active" data-tab="past">Past Events</div>
             </div>
-            <div class="tab-content active" id="upcoming-content">
+            <div class="tab-content" id="upcoming-content">
                 <div class="table-container">
                     <table>
                         <thead>
@@ -170,12 +170,19 @@
                                 <td>{{ activity.venue }}</td>
                                 <td>{{ activity.overview }}</td>
                             </tr>
+                            {% else %}
+                            <tr>
+                                <td colspan="4" style="text-align: center; padding: 40px; color: var(--gray);">
+                                    <i class="fas fa-calendar-alt" style="font-size: 2rem; margin-bottom: 15px; display: block;"></i>
+                                    Stay tuned! We are currently planning some exciting new events. Check back soon.
+                                </td>
+                            </tr>
                             {% endfor %}
                         </tbody>
                     </table>
                 </div>
             </div>
-            <div class="tab-content" id="past-content">
+            <div class="tab-content active" id="past-content">
                 <div class="table-container">
                     <table>
                         <thead>
