@@ -121,7 +121,8 @@ def init_sample_data():
             { "name": "Shreyash Nuguru", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "nshreyash_csb253237@mgit.ac.in", "role": "Member" },
             { "name": "Sharan Mittapalli", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "smittapalli_csd256756@mgit.ac.in", "role": "Member" },
             { "name": "Akshayapriya", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "aakshayapriya_cse230570@mgit.ac.in", "role": "Member" },
-            { "name": "Saketh Reddy Ginne", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "gsakethreddy_cse2505l9@mgit.ac.in", "role": "Member" }
+            { "name": "Saketh Reddy Ginne", "roll_no": "-", "branch": "-", "year_sem": "-", "phone": "-", "email": "gsakethreddy_cse2505l9@mgit.ac.in", "role": "Member" },
+            { "name": "Vaishnavi Guttapally", "roll_no": "-", "branch": "CSE", "year_sem": "2nd", "phone": "-", "email": "gvaishnavi_cse240589@mgit.ac.in", "role": "Member" }
         ]
         
         for member_data in sample_members:
